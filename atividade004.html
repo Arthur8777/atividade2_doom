@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Atividade DOM Interativa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Atividade DOM</h1>
+
+    
+    <h2>Contador</h2>
+    <p>Valor: <span id="contador">0</span></p>
+    <button id="incrementar">+</button>
+    <button id="decrementar">-</button>
+
+    
+    <h2>Adicionar Texto</h2>
+    <input type="text" id="inputTexto" placeholder="Digite algo e pressione Enter">
+    <p>Caracteres (sem espaço): <span id="charCount">0</span></p>
+    <div id="paragrafos"></div>
+
+    
+    <h2>Adicionar Lista</h2>
+    <select id="tipoLista">
+        <option value="ul">Lista não ordenada</option>
+        <option value="ol">Lista ordenada</option>
+    </select>
+    <button id="addLista">Adicionar Lista</button>
+    <div id="listas"></div>
+
+    
+    <h2>Reset</h2>
+    <button id="reset">Resetar Tudo</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
